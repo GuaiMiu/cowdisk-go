@@ -1,0 +1,6 @@
+/backend/logs/
+/backend/.gocache/
+/backend/.gomodcache/
+/.gocache/
+/.idea/
+/.pnpm-store/

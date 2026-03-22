@@ -1,0 +1,119 @@
+/* 后台管理页统一复用这套搜索/筛选/操作区布局，保证桌面端两段式、移动端两列式体验一致。 */
+.management-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.management-toolbar__row {
+  display: grid;
+  gap: 14px;
+  align-items: start;
+}
+
+.management-toolbar__row > * {
+  min-width: 0;
+}
+
+.management-toolbar__row--filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.management-toolbar__row--actions {
+  grid-template-columns: repeat(2, minmax(120px, 180px)) 1fr auto;
+  align-items: center;
+}
+
+.management-toolbar__row--actions-compact {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.management-toolbar__search {
+  flex: 1 1 320px;
+  width: 100%;
+}
+
+.management-toolbar__select {
+  width: 168px;
+  flex: 0 0 168px;
+}
+
+.management-toolbar__date-range {
+  width: 288px;
+  flex: 0 0 288px;
+}
+
+.management-toolbar__spacer {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.management-toolbar__primary {
+  justify-self: end;
+}
+
+.management-toolbar__query {
+  flex: none;
+}
+
+@media (max-width: 1024px) {
+  .management-toolbar__row--actions,
+  .management-toolbar__row--actions-compact {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .management-toolbar__row--filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .management-toolbar__search,
+  .management-toolbar__primary,
+  .management-toolbar__spacer {
+    grid-column: 1 / -1;
+  }
+
+  .management-toolbar__select {
+    width: 100%;
+    flex: none;
+  }
+
+  .management-toolbar__date-range {
+    width: 100%;
+    flex: none;
+  }
+
+  .management-toolbar__query {
+    justify-self: end;
+  }
+
+  .management-toolbar__primary {
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 768px) {
+  .management-toolbar__row--filters,
+  .management-toolbar__row--actions,
+  .management-toolbar__row--actions-compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .management-toolbar__search {
+    grid-column: 1 / -1;
+  }
+
+  .management-toolbar .base-button,
+  .management-toolbar .base-select {
+    width: 100%;
+  }
+
+  .management-toolbar__query {
+    justify-self: stretch;
+  }
+}

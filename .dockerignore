@@ -1,0 +1,22 @@
+# 忽略版本库和 IDE 元数据，减小构建上下文体积。
+.git
+.idea
+
+# 忽略本地缓存目录，避免无意义地复制到 Docker 构建上下文。
+.gocache
+backend/.gocache
+backend/.gomodcache
+
+# 忽略运行期文件，镜像内会自行创建目录。
+backend/data
+backend/logs
+
+# 忽略系统临时文件。
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+
+fronted/node_modules
+fronted/dist
+fronted/.pnpm-store

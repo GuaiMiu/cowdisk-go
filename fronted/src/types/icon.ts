@@ -1,0 +1,43 @@
+// 项目内统一的图标标识，业务层只使用这套 token，不直接依赖具体图标库命名。
+export const appIconNames = [
+  'alert-circle',
+  'ban',
+  'bell',
+  'calendar-range',
+  'check',
+  'chevron-down',
+  'chevron-left',
+  'chevron-right',
+  'close',
+  'dashboard',
+  'edit',
+  'files',
+  'help',
+  'languages',
+  'menu',
+  'menu-tree',
+  'monitor-smartphone',
+  'moon',
+  'logs',
+  'plus',
+  'reset',
+  'roles',
+  'search',
+  'settings',
+  'share',
+  'sidebar-collapse',
+  'sidebar-expand',
+  'square',
+  'square-check',
+  'square-minus',
+  'trash',
+  'info',
+  'sun',
+  'user',
+  'warning',
+  'users',
+] as const
+
+export type AppIconName = (typeof appIconNames)[number]
+
+

@@ -1,0 +1,13 @@
+/* 表单弹窗统一使用这套底部操作布局，避免各业务弹窗重复维护 footer 样式。 */
+.dialog-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .dialog-form-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,249 @@
+:root {
+  /* Linear 风格优先用纯净层级和微弱对比，减少装饰性渐变。 */
+  --color-page: #f4f5f7;
+  --color-page-radial: rgba(229, 233, 240, 0.18);
+  --color-page-gradient-start: #f5f6f8;
+  --color-page-gradient-end: #f3f4f6;
+  --color-sidebar-gradient-start: #f7f8fa;
+  --color-sidebar-gradient-end: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-surface-soft: #fafbfc;
+  --color-surface-muted: #f3f4f6;
+  --color-surface-overlay: rgba(247, 248, 250, 0.92);
+  --color-surface-strong: rgba(255, 255, 255, 0.98);
+  --color-surface-elevated: rgba(255, 255, 255, 0.99);
+  --color-text: #17191c;
+  --color-text-muted: #616772;
+  --color-text-subtle: #8b92a0;
+  --color-border: rgba(23, 25, 28, 0.08);
+  --color-border-strong: rgba(23, 25, 28, 0.14);
+  --color-border-soft: rgba(23, 25, 28, 0.08);
+  --color-fill-soft: rgba(23, 25, 28, 0.04);
+  --color-fill-strong: rgba(23, 25, 28, 0.06);
+  --color-fill-selected: rgba(23, 25, 28, 0.07);
+  --color-fill-hover: rgba(23, 25, 28, 0.06);
+  --color-fill-mask: rgba(15, 23, 42, 0.26);
+  --color-fill-mask-strong: rgba(15, 23, 42, 0.32);
+  --color-fill-thumb: rgba(23, 25, 28, 0.16);
+  --color-fill-thumb-hover: rgba(23, 25, 28, 0.26);
+  --color-fill-inverse: #17191c;
+  --color-text-inverse: #ffffff;
+  --color-focus-ring: rgba(23, 25, 28, 0.08);
+  --color-danger-ring: rgba(196, 61, 47, 0.18);
+  --color-danger-soft: rgba(196, 61, 47, 0.08);
+  --color-danger-border: rgba(196, 61, 47, 0.16);
+  --color-warning-soft: rgba(166, 100, 29, 0.08);
+  --color-warning-border: rgba(166, 100, 29, 0.16);
+  --color-info-soft: rgba(33, 99, 235, 0.08);
+  --color-info-border: rgba(33, 99, 235, 0.16);
+  --color-success-soft: rgba(20, 131, 92, 0.08);
+  --color-success-border: rgba(20, 131, 92, 0.16);
+  --color-card-gradient-start: rgba(255, 255, 255, 0.99);
+  --color-card-gradient-end: rgba(255, 255, 255, 0.99);
+  --color-card-muted-gradient-start: rgba(250, 251, 252, 0.99);
+  --color-card-muted-gradient-end: rgba(250, 251, 252, 0.99);
+  --color-avatar-gradient-start: #eceff3;
+  --color-avatar-gradient-end: #e3e7ee;
+  --color-avatar-text: #3d4451;
+  --color-badge-bg: rgba(23, 25, 28, 0.06);
+  --color-badge-text: #4f5663;
+  --color-success: #14835c;
+  --color-warning: #a6641d;
+  --color-danger: #c43d2f;
+  --color-info: #4b5563;
+  --shadow-card: 0 1px 2px rgba(23, 25, 28, 0.04);
+  --shadow-soft: 0 1px 2px rgba(23, 25, 28, 0.04);
+  --shadow-dropdown: 0 12px 32px rgba(23, 25, 28, 0.12);
+  --shadow-xs: 0 1px 2px rgba(23, 25, 28, 0.06);
+  --shadow-focus: 0 1px 2px rgba(23, 25, 28, 0.04);
+  --shadow-panel: 0 16px 40px rgba(23, 25, 28, 0.16);
+  --shadow-pressed: none;
+  --shadow-inverse-inset: none;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 36px;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --letter-spacing-tight: -0.03em;
+  --letter-spacing-tighter: -0.05em;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  /* 布局壳层单独维护页边距和头部节奏，避免页面头与顶栏各自写魔法数。 */
+  --app-shell-padding-x: 32px;
+  --app-shell-padding-x-mobile: 20px;
+  --app-shell-section-gap: 24px;
+  --app-shell-content-padding-top: 28px;
+  --app-shell-content-padding-bottom: 40px;
+  --app-shell-header-min-height: 76px;
+  --app-shell-header-padding-y: 18px;
+  --app-shell-header-gap: 20px;
+  --app-shell-page-header-gap: 16px;
+  --app-shell-page-header-copy-gap: 8px;
+  --app-shell-page-section-gap: 26px;
+  /* 侧边栏几何统一收敛到这些变量，边界线不再参与内容区尺寸计算。 */
+  --sidebar-divider-width: 1px;
+  --sidebar-inner-padding-inline: 14px;
+  --sidebar-track-width: 44px;
+  --sidebar-icon-size: 18px;
+  --sidebar-item-radius: 14px;
+  --sidebar-label-gap: 12px;
+  --sidebar-shell-gap: 20px;
+  --sidebar-shell-padding-top: 20px;
+  --sidebar-shell-padding-bottom: 14px;
+  --sidebar-logo-padding-y: 4px;
+  --sidebar-section-gap: 20px;
+  --sidebar-section-inner-gap: 10px;
+  --sidebar-item-gap: 6px;
+  --sidebar-title-offset: 12px;
+  --sidebar-title-min-height: 17px;
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: calc(
+          var(--sidebar-track-width) +
+          (var(--sidebar-inner-padding-inline) * 2)
+  );
+  /* 侧边栏展开收起单独用一组节奏，避免和普通 hover 过渡混在一起。 */
+  --sidebar-layout-duration: 320ms;
+  --sidebar-layout-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 160ms ease;
+}
+
+:root[data-theme='dark'] {
+  /* 深色主题同样保持冷静、薄层次，而不是高装饰感。 */
+  --color-page: #0e0f12;
+  --color-page-radial: rgba(255, 255, 255, 0.02);
+  --color-page-gradient-start: #0e0f12;
+  --color-page-gradient-end: #0e0f12;
+  --color-sidebar-gradient-start: #111317;
+  --color-sidebar-gradient-end: #111317;
+  --color-surface: #15171b;
+  --color-surface-soft: #181b20;
+  --color-surface-muted: #1d2127;
+  --color-surface-overlay: rgba(17, 19, 23, 0.92);
+  --color-surface-strong: rgba(21, 23, 27, 0.98);
+  --color-surface-elevated: rgba(24, 27, 32, 0.99);
+  --color-text: #f3f4f6;
+  --color-text-muted: #a1a7b3;
+  --color-text-subtle: #7b828e;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.14);
+  --color-border-soft: rgba(255, 255, 255, 0.08);
+  --color-fill-soft: rgba(255, 255, 255, 0.04);
+  --color-fill-strong: rgba(255, 255, 255, 0.06);
+  --color-fill-selected: rgba(255, 255, 255, 0.08);
+  --color-fill-hover: rgba(255, 255, 255, 0.06);
+  --color-fill-mask: rgba(5, 6, 8, 0.56);
+  --color-fill-mask-strong: rgba(5, 6, 8, 0.68);
+  --color-fill-thumb: rgba(255, 255, 255, 0.14);
+  --color-fill-thumb-hover: rgba(255, 255, 255, 0.22);
+  --color-fill-inverse: #f3f4f6;
+  --color-text-inverse: #111317;
+  --color-focus-ring: rgba(255, 255, 255, 0.08);
+  --color-danger-ring: rgba(233, 91, 74, 0.22);
+  --color-danger-soft: rgba(233, 91, 74, 0.12);
+  --color-danger-border: rgba(233, 91, 74, 0.2);
+  --color-warning-soft: rgba(214, 143, 48, 0.12);
+  --color-warning-border: rgba(214, 143, 48, 0.2);
+  --color-info-soft: rgba(81, 132, 255, 0.12);
+  --color-info-border: rgba(81, 132, 255, 0.2);
+  --color-success-soft: rgba(46, 182, 125, 0.12);
+  --color-success-border: rgba(46, 182, 125, 0.2);
+  --color-card-gradient-start: rgba(21, 23, 27, 0.99);
+  --color-card-gradient-end: rgba(21, 23, 27, 0.99);
+  --color-card-muted-gradient-start: rgba(24, 27, 32, 0.99);
+  --color-card-muted-gradient-end: rgba(24, 27, 32, 0.99);
+  --color-avatar-gradient-start: #2b3039;
+  --color-avatar-gradient-end: #23272f;
+  --color-avatar-text: #edf1f7;
+  --color-badge-bg: rgba(255, 255, 255, 0.08);
+  --color-badge-text: #c5cbd6;
+  --color-success: #2eb67d;
+  --color-warning: #d68f30;
+  --color-danger: #e95b4a;
+  --color-info: #7f8896;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-dropdown: 0 18px 48px rgba(0, 0, 0, 0.36);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-focus: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-panel: 0 24px 64px rgba(0, 0, 0, 0.42);
+  --shadow-pressed: none;
+  --shadow-inverse-inset: none;
+}
+
+@media (max-width: 768px) {
+  :root {
+    /* 移动端统一收一档字号与壳层节奏，避免每个页面各自单独缩放。 */
+    --radius-sm: 9px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --font-size-xs: 11px;
+    --font-size-sm: 12px;
+    --font-size-md: 13px;
+    --font-size-lg: 15px;
+    --font-size-xl: 18px;
+    --font-size-2xl: 24px;
+    --font-size-3xl: 30px;
+    --space-2: 6px;
+    --space-3: 10px;
+    --space-4: 14px;
+    --space-5: 18px;
+    --space-6: 20px;
+    --space-8: 28px;
+    --app-shell-padding-x: var(--app-shell-padding-x-mobile);
+    --app-shell-section-gap: 20px;
+    --app-shell-content-padding-top: 22px;
+    --app-shell-content-padding-bottom: 28px;
+    --app-shell-header-min-height: 68px;
+    --app-shell-header-padding-y: 14px;
+    --app-shell-header-gap: 14px;
+    --app-shell-page-header-gap: 12px;
+    --app-shell-page-header-copy-gap: 6px;
+    --app-shell-page-section-gap: 20px;
+    --sidebar-item-radius: 12px;
+    --sidebar-shell-gap: 16px;
+    --sidebar-shell-padding-top: 16px;
+    --sidebar-shell-padding-bottom: 12px;
+    --sidebar-section-gap: 16px;
+    --sidebar-section-inner-gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    /* 超窄屏再缩一档，保证标题、对话框和输入控件不会显得过重。 */
+    --radius-sm: 8px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --font-size-xs: 11px;
+    --font-size-sm: 12px;
+    --font-size-md: 13px;
+    --font-size-lg: 14px;
+    --font-size-xl: 16px;
+    --font-size-2xl: 21px;
+    --font-size-3xl: 26px;
+    --space-3: 8px;
+    --space-4: 12px;
+    --space-5: 16px;
+    --space-6: 18px;
+    --space-8: 24px;
+    --app-shell-padding-x: 16px;
+    --app-shell-content-padding-top: 18px;
+    --app-shell-content-padding-bottom: 24px;
+    --app-shell-header-min-height: 62px;
+    --app-shell-header-padding-y: 12px;
+    --app-shell-header-gap: 12px;
+    --app-shell-page-section-gap: 18px;
+  }
+}
