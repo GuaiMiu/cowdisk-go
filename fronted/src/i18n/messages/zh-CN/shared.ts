@@ -558,7 +558,7 @@ export default {
     language: '语言',
     localeEnUS: '英文',
     localeZhCN: '中文',
-    logout: '退出登录',
+    logout: '注销',
     profile: '个人资料',
     themeDark: '切换到深色主题',
     themeLight: '切换到浅色主题',

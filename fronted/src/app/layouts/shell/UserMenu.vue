@@ -170,10 +170,15 @@ const openAccountSettings = async (close: () => void) => {
   color: var(--color-danger);
 }
 
-@media (max-width: 768px) {
-  .user-menu__copy {
-    display: none;
-  }
+.user-menu__trigger {
+  padding: 2px;
+  border-radius: 999px;
+  gap: 0;
+}
+
+.user-menu__copy,
+.user-menu__chevron {
+  display: none;
 }
 </style>
 

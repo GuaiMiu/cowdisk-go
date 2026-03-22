@@ -146,7 +146,7 @@ const cycleTheme = () => {
 .app-header__end {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 10px;
 }
 
 .app-header__breadcrumb {
@@ -193,5 +193,4 @@ const cycleTheme = () => {
   }
 }
 </style>
-
 

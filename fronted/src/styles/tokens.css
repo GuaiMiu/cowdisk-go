@@ -81,13 +81,13 @@
   --space-6: 24px;
   --space-8: 32px;
   /* 布局壳层单独维护页边距和头部节奏，避免页面头与顶栏各自写魔法数。 */
-  --app-shell-padding-x: 32px;
-  --app-shell-padding-x-mobile: 20px;
+  --app-shell-padding-x: 20px;
+  --app-shell-padding-x-mobile: 14px;
   --app-shell-section-gap: 24px;
-  --app-shell-content-padding-top: 28px;
-  --app-shell-content-padding-bottom: 40px;
+  --app-shell-content-padding-top: 16px;
+  --app-shell-content-padding-bottom: 22px;
   --app-shell-header-min-height: 76px;
-  --app-shell-header-padding-y: 18px;
+  --app-shell-header-padding-y: 12px;
   --app-shell-header-gap: 20px;
   --app-shell-page-header-gap: 16px;
   --app-shell-page-header-copy-gap: 8px;
@@ -108,7 +108,7 @@
   --sidebar-item-gap: 6px;
   --sidebar-title-offset: 12px;
   --sidebar-title-min-height: 17px;
-  --sidebar-width: 248px;
+  --sidebar-width: 224px;
   --sidebar-collapsed-width: calc(
           var(--sidebar-track-width) +
           (var(--sidebar-inner-padding-inline) * 2)
@@ -203,10 +203,10 @@
     --space-8: 28px;
     --app-shell-padding-x: var(--app-shell-padding-x-mobile);
     --app-shell-section-gap: 20px;
-    --app-shell-content-padding-top: 22px;
-    --app-shell-content-padding-bottom: 28px;
+    --app-shell-content-padding-top: 14px;
+    --app-shell-content-padding-bottom: 20px;
     --app-shell-header-min-height: 68px;
-    --app-shell-header-padding-y: 14px;
+    --app-shell-header-padding-y: 10px;
     --app-shell-header-gap: 14px;
     --app-shell-page-header-gap: 12px;
     --app-shell-page-header-copy-gap: 6px;
@@ -238,11 +238,11 @@
     --space-5: 16px;
     --space-6: 18px;
     --space-8: 24px;
-    --app-shell-padding-x: 16px;
-    --app-shell-content-padding-top: 18px;
-    --app-shell-content-padding-bottom: 24px;
+    --app-shell-padding-x: 12px;
+    --app-shell-content-padding-top: 12px;
+    --app-shell-content-padding-bottom: 16px;
     --app-shell-header-min-height: 62px;
-    --app-shell-header-padding-y: 12px;
+    --app-shell-header-padding-y: 8px;
     --app-shell-header-gap: 12px;
     --app-shell-page-section-gap: 18px;
   }

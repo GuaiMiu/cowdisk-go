@@ -151,7 +151,7 @@ const cycleTheme = () => {
 .drive-header__end {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 10px;
 }
 
 .drive-header__breadcrumb {

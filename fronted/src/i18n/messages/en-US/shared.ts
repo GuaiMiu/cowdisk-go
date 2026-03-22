@@ -558,7 +558,7 @@ export default {
     language: 'Language',
     localeEnUS: 'English',
     localeZhCN: 'Chinese',
-    logout: 'Sign out',
+    logout: 'Log out',
     profile: 'Profile',
     themeDark: 'Switch to dark theme',
     themeLight: 'Switch to light theme',
